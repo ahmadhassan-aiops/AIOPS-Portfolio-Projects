@@ -10,7 +10,7 @@ built from these notebooks: the app code lives in its own repository, linked fro
 |---|---|
 | [Data analysis](1.%20Data-analysis-with-python-Projects) | Exploratory analysis of business data with Python, findings first. Seven are live apps. |
 | [Machine learning](2.%20Machine%20Learning%20Projects) | Classification, regression, forecasting and risk simulation. Eight are live apps. |
-| [Deep learning](3.%20Deep%20Learning%20Projects) | Neural networks on tabular data and medical images. |
+| [Deep learning](3.%20Deep%20Learning%20Projects) | Neural networks on tabular data and brain MRI, each scored the way it would be used. |
 | [Computer vision](4.%20Computer%20Vision%20Projects) | Image classifiers exported to ONNX. Both are live apps. |
 | [Natural language processing](5.%20Natural%20Languague%20Projects) | Support ticket triage with open models, a live app. |
 | [Generative AI](6.%20Gen%20AI%20Projects) | RAG, routing with structured output, fine-tuning and diffusion. Two are live apps. |

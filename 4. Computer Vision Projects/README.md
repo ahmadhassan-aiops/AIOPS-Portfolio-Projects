@@ -21,7 +21,7 @@ From one top-down photo of a seedling, names its species among 12 (three crops, 
 
 **Tools:** Python, PyTorch, torchvision, ONNX Runtime, Streamlit
 
-[Live app](https://sproutcheck-seedling-classifier-application.streamlit.app/) · [App code](https://github.com/ahmadhassan-aiops/sproutcheck-seedling-classifier-application) · [Notebook](5.%20CV%20Project/Seedling_Classification.ipynb) · [Project folder](5.%20CV%20Project)
+[Live app](https://sproutcheck-seedling-classifier-application.streamlit.app/) · [App code](https://github.com/ahmadhassan-aiops/sproutcheck-seedling-classifier-application) · [Notebook](plant-seedling-classification-model/Seedling_Classification.ipynb) · [Project folder](plant-seedling-classification-model)
 
 ### Lung Cancer Detection
 
