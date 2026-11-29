@@ -8,7 +8,7 @@ class activation map, it runs on CPU in the app. For learning and demonstration 
 
 | | |
 |---|---|
-| **Live app** | [lung-cancer-detection-application.streamlit.app](https://lung-cancer-detection-application.streamlit.app/) |
+| **Live app** | [lung-tissue-cancer-detection.streamlit.app](https://lung-tissue-cancer-detection.streamlit.app/) |
 | **App code** | [ahmadhassan-aiops/lung-cancer-detection-application](https://github.com/ahmadhassan-aiops/lung-cancer-detection-application) (training in `train.py`) |
 | **Notebook** | [Lung_Cancer_Detection.ipynb](Lung_Cancer_Detection.ipynb) |
 | **Model** | [model/](model): `lung_cancer_detection.onnx`, `cam_weights.npy` and `metadata.json` (classes, split, scores, calibration) |
