@@ -1,0 +1,356 @@
+{
+ "classes": [
+  "Adenocarcinoma",
+  "Benign tissue",
+  "Squamous cell carcinoma"
+ ],
+ "folders": {
+  "lung_aca": "Adenocarcinoma",
+  "lung_n": "Benign tissue",
+  "lung_scc": "Squamous cell carcinoma"
+ },
+ "input_size": 224,
+ "stored_size": 256,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "temperature": 0.5606,
+ "chosen": "efficientnet_b0",
+ "selection": "highest validation macro F1, then accuracy",
+ "counts": {
+  "images": 15000,
+  "photos": 740,
+  "per_class_images": {
+   "Adenocarcinoma": 5000,
+   "Benign tissue": 5000,
+   "Squamous cell carcinoma": 5000
+  },
+  "per_class_photos": {
+   "Adenocarcinoma": 243,
+   "Benign tissue": 249,
+   "Squamous cell carcinoma": 248
+  },
+  "train_images": 10522,
+  "val_images": 2290,
+  "test_images": 2188,
+  "train_photos": 517,
+  "val_photos": 112,
+  "test_photos": 111,
+  "val_images_scored": 447,
+  "train_images_per_photo_per_epoch": 4
+ },
+ "results": {
+  "frozen_features_logreg": {
+   "val": {
+    "accuracy": 0.9508,
+    "macro_f1": 0.9505,
+    "recall": {
+     "Adenocarcinoma": 0.953,
+     "Benign tissue": 0.993,
+     "Squamous cell carcinoma": 0.905
+    }
+   },
+   "test": {
+    "accuracy": 0.9666,
+    "macro_f1": 0.9664,
+    "recall": {
+     "Adenocarcinoma": 0.95,
+     "Benign tissue": 0.999,
+     "Squamous cell carcinoma": 0.951
+    }
+   }
+  },
+  "efficientnet_b0": {
+   "val": {
+    "accuracy": 0.9799,
+    "macro_f1": 0.9797,
+    "recall": {
+     "Adenocarcinoma": 0.959,
+     "Benign tissue": 1.0,
+     "Squamous cell carcinoma": 0.98
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "loss": 0.7557,
+     "val_accuracy": 0.962,
+     "val_macro_f1": 0.9616,
+     "seconds": 221.3
+    },
+    {
+     "epoch": 2,
+     "loss": 0.4328,
+     "val_accuracy": 0.9083,
+     "val_macro_f1": 0.9063,
+     "seconds": 141.1
+    },
+    {
+     "epoch": 3,
+     "loss": 0.4035,
+     "val_accuracy": 0.9687,
+     "val_macro_f1": 0.9685,
+     "seconds": 108.8
+    },
+    {
+     "epoch": 4,
+     "loss": 0.3742,
+     "val_accuracy": 0.9664,
+     "val_macro_f1": 0.9662,
+     "seconds": 106.1
+    },
+    {
+     "epoch": 5,
+     "loss": 0.3514,
+     "val_accuracy": 0.9553,
+     "val_macro_f1": 0.955,
+     "seconds": 105.9
+    },
+    {
+     "epoch": 6,
+     "loss": 0.3442,
+     "val_accuracy": 0.9799,
+     "val_macro_f1": 0.9797,
+     "seconds": 105.8
+    },
+    {
+     "epoch": 7,
+     "loss": 0.3306,
+     "val_accuracy": 0.9732,
+     "val_macro_f1": 0.973,
+     "seconds": 105.8
+    },
+    {
+     "epoch": 8,
+     "loss": 0.3202,
+     "val_accuracy": 0.9709,
+     "val_macro_f1": 0.9707,
+     "seconds": 105.3
+    },
+    {
+     "epoch": 9,
+     "loss": 0.3109,
+     "val_accuracy": 0.9754,
+     "val_macro_f1": 0.9752,
+     "seconds": 105.3
+    },
+    {
+     "epoch": 10,
+     "loss": 0.3056,
+     "val_accuracy": 0.9776,
+     "val_macro_f1": 0.9775,
+     "seconds": 105.8
+    },
+    {
+     "epoch": 11,
+     "loss": 0.3031,
+     "val_accuracy": 0.9776,
+     "val_macro_f1": 0.9775,
+     "seconds": 106.5
+    },
+    {
+     "epoch": 12,
+     "loss": 0.3058,
+     "val_accuracy": 0.9776,
+     "val_macro_f1": 0.9775,
+     "seconds": 106.0
+    }
+   ],
+   "parameters": 4011391
+  }
+ },
+ "test": {
+  "accuracy": 0.9762,
+  "macro_f1": 0.976,
+  "recall": {
+   "Adenocarcinoma": 0.955,
+   "Benign tissue": 0.999,
+   "Squamous cell carcinoma": 0.974
+  },
+  "roc_auc_ovr": 0.9988
+ },
+ "test_by_photo": {
+  "accuracy": 0.991,
+  "macro_f1": 0.991,
+  "recall": {
+   "Adenocarcinoma": 0.973,
+   "Benign tissue": 1.0,
+   "Squamous cell carcinoma": 1.0
+  }
+ },
+ "confusion": [
+  [
+   683,
+   0,
+   32
+  ],
+  [
+   1,
+   741,
+   0
+  ],
+  [
+   19,
+   0,
+   712
+  ]
+ ],
+ "calibration": [
+  {
+   "band": "0-60%",
+   "n": 17,
+   "mean_confidence": 0.545,
+   "accuracy": 0.353
+  },
+  {
+   "band": "60-80%",
+   "n": 32,
+   "mean_confidence": 0.717,
+   "accuracy": 0.562
+  },
+  {
+   "band": "80-95%",
+   "n": 94,
+   "mean_confidence": 0.901,
+   "accuracy": 0.83
+  },
+  {
+   "band": "95-100%",
+   "n": 2045,
+   "mean_confidence": 0.994,
+   "accuracy": 0.995
+  }
+ ],
+ "onnx_max_diff": 2.86102294921875e-06,
+ "onnx_mb": 16.04,
+ "samples": [
+  {
+   "file": "lungaca1131.jpg",
+   "photo": 612,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca1060.jpg",
+   "photo": 598,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca1515.jpg",
+   "photo": 543,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca100.jpg",
+   "photo": 697,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca1021.jpg",
+   "photo": 741,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca1210.jpg",
+   "photo": 666,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca1226.jpg",
+   "photo": 558,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungaca114.jpg",
+   "photo": 685,
+   "label": "Adenocarcinoma"
+  },
+  {
+   "file": "lungn1157.jpg",
+   "photo": 879,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn1263.jpg",
+   "photo": 860,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn1067.jpg",
+   "photo": 785,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn1032.jpg",
+   "photo": 956,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn2160.jpg",
+   "photo": 981,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn1074.jpg",
+   "photo": 916,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn121.jpg",
+   "photo": 790,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungn1058.jpg",
+   "photo": 926,
+   "label": "Benign tissue"
+  },
+  {
+   "file": "lungscc1586.jpg",
+   "photo": 1098,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc1232.jpg",
+   "photo": 1071,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc1419.jpg",
+   "photo": 1013,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc1713.jpg",
+   "photo": 1175,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc1025.jpg",
+   "photo": 1223,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc216.jpg",
+   "photo": 1158,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc1096.jpg",
+   "photo": 1026,
+   "label": "Squamous cell carcinoma"
+  },
+  {
+   "file": "lungscc1582.jpg",
+   "photo": 1160,
+   "label": "Squamous cell carcinoma"
+  }
+ ],
+ "epochs": 12
+}
