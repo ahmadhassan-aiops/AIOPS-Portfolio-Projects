@@ -25,7 +25,7 @@ Sponsorship data for 114 events, 40 athletes, 8 sports and 5 regions (2022 to 20
 
 ### HR dashboard
 
-An HR dashboard built to a written requirements sheet: headcount by department, locals, secondees and expatriates, work permits and contracts close to expiry, retirements, offboarding, the skill pool, graduate programmes and promotions.
+An HR dashboard built to a written requirements sheet: headcount by department, locals, secondees and expatriates, work permits and contracts close to expiry, retirements, offboarding, the skill pool, graduate programmes and promotions. The data came from a client and is private: it is kept out of this repository, so only the report file is here.
 
 **Tools:** Excel, Power BI
 
@@ -33,15 +33,15 @@ An HR dashboard built to a written requirements sheet: headcount by department, 
 
 ### Power BI App Builder
 
-A capstone report on recruitment data (training profiles, accounts and screening scores) packaged with Power BI's app builder. The source data is in the Power BI Capstone data folder.
+A capstone report on recruitment data (training profiles, accounts and screening scores) packaged with Power BI's app builder. The data came from a client and is private: it is kept out of this repository, so only the report file is here.
 
 **Tools:** Power BI, Power Query, DAX
 
-[Project folder](Power%20BI%20App%20Builder%20Project) · [Capstone data](Power%20BI%20Capstone%20data)
+[Project folder](Power%20BI%20App%20Builder%20Project)
 
 ### Member data guide
 
-A Power BI solution on health plan member data: members by organisation, provider, age and sex.
+A Power BI solution on health plan member data: members by organisation, provider, age and sex. The data came from a client and is private: it is kept out of this repository, so only the report file is here.
 
 **Tools:** Power BI, DAX
 

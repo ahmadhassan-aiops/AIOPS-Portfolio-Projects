@@ -28,7 +28,7 @@ campaigns and content engage customers, where customers drop off before buying, 
 | `engagement.csv` | 4,623 | Content engagement: views, clicks and likes by content type |
 | `product.csv` | 20 | Products with price and price category |
 
-The database backup is [MarketingAnalytics.bak](MarketingAnalytics.bak) (restore it in SQL Server to run the queries).
+The SQL Server database backup (`MarketingAnalytics.bak`) is not included because of its size; the CSV files above hold the same tables.
 
 **Tools:** SQL Server, T-SQL, Python (pandas, NLTK VADER, pyodbc), Power BI, DAX
 
