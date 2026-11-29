@@ -1,0 +1,6 @@
+{
+ "slice_accuracy": 0.99031648559282,
+ "slice_macro_f1": 0.979360334248142,
+ "test_slices": 4234,
+ "test_slices_whose_patient_is_in_training": 1.0
+}

@@ -9,3 +9,7 @@ Powerbi/HR_Dashboard/HR_DASHBOARD_REV1-1.xlsx
 Powerbi/Power BI App Builder Project/Power BI Capstone data.xlsx
 Powerbi/Power BI Capstone data/
 Powerbi/PowerBI_MemberData_Guide/data.csv
+
+# Alzheimer's: per-patient predictions carry OASIS subject ids and diagnoses (2026-11-29)
+3. Deep Learning Projects/alzheimer Disease Detection/results/*.csv
+__pycache__/

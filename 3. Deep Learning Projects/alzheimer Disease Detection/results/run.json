@@ -1,0 +1,19 @@
+{
+ "patients": 347,
+ "slices": 21167,
+ "classes": [
+  "Non demented",
+  "Very mild",
+  "Mild or moderate"
+ ],
+ "image_size": [
+  192,
+  384
+ ],
+ "epochs": 10,
+ "batch": 64,
+ "folds": 5,
+ "seed": 42,
+ "device": "NVIDIA GeForce RTX 5050",
+ "torch": "2.14.1+cu130"
+}
